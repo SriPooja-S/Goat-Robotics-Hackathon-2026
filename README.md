@@ -500,7 +500,7 @@ robot.wait_ticks > 60       # fallback timeout
 ---
 
 ## Video Demo 
-[Click here to watch the full demo]()
+[Click here to watch the full demo](https://www.loom.com/share/d042c0fe468a4c61bc9ab77efd1eb4bb)
 
 ##  Screenshots
 
