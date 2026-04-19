@@ -507,23 +507,8 @@ robot.wait_ticks > 60       # fallback timeout
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### Output
-![Output](screenshots/image.png)
+### Results summary
+![Results Summary](screenshots/image.png)
 
-
-## Results Summary
-
-Running `python run_sim.py --robots 10 --ticks 600 --speed 1.0`:
-
-```
-Elapsed sim time : 60.0s
-Total completions: 162 tasks
-Avg delay        : 3.10s
-Avg throughput   : 2.7 tasks/sec
-Total replans    : 7
-Deadlocks        : 0
-Emergency stops  : 3
-Total distance   : ~110,000 units
-```
 
 The system demonstrates continuous, deadlock-free operation with automatic congestion avoidance and safety behavior across 10 robots completing 162 delivery tasks in 60 simulated seconds.
